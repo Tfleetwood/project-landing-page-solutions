@@ -1,0 +1,94 @@
+body{
+    font-family: 'Times New Roman', Times, serif;
+    margin: 0;
+    min-height: 100vh;
+    background-color: #0d1117;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+p{
+    margin: 0;
+    padding: 0;
+}
+
+a:link, a:visited, a:hover, a:active{
+    color: white;
+    text-decoration: none;
+}
+
+.header{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 25px;
+}
+
+.header img{
+    border-radius: 15px;
+    margin-top: 15px;
+    width: 240px;
+    height: auto;
+}
+
+.left-links{
+    display: flex;
+    gap: 24px;
+    font-size: 24px;
+}
+
+.hero-banner{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.left-content{
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+}
+
+.right-image img{
+    width: 240px;
+    height: auto;
+}
+
+.body{
+    display: flex;
+    flex-direction: column;
+}
+
+.section-title{
+    text-align: center;
+}
+
+.container{
+    display: flex;
+
+}
+
+.selections{
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+}
+
+.banner{
+    display: flex;
+    background-color: #e5e7eb;
+    flex-direction: column;
+}
+
+.email-sign-up{
+    background-color: white;
+    display: flex;
+}
+
+.footer{
+    display: flex;
+    flex-direction: column;
+    background: #0d1117;
+
+}
