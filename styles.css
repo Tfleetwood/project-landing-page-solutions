@@ -42,7 +42,15 @@ a:link, a:visited, a:hover, a:active{
 .left-content{
     display: flex;
     flex-direction: column;
-    width: 300px;
+    width: 500px;
+}
+
+.left-content h2{
+    font-size: 48px;
+}
+
+.left-content p{
+    font-size: 18px;
 }
 
 .left-content a{
