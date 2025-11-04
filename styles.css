@@ -36,13 +36,13 @@ a:link, a:visited, a:hover, a:active{
 .left-links{
     display: flex;
     gap: 24px;
-    font-size: 18px;
-    margin-right: 32px;
 }
 
 .hero-banner{
     display: flex;
     justify-content: space-around;
+    margin: 12px;
+    padding: 12px;
 }
 
 .left-content{
@@ -75,13 +75,22 @@ a:link, a:visited, a:hover, a:active{
 
 .section-title{
     text-align: center;
+    color: #0d1117;
 }
 
 .container{
     display: flex;
-
 }
 
+.info{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.info img{
+    width: 300px;
+}
 .selections{
     display: flex;
     flex-direction: column;
