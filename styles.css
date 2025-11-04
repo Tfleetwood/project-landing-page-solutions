@@ -1,13 +1,9 @@
 body{
     font-family: 'Times New Roman', Times, serif;
-    margin: 0;
-    min-height: 100vh;
-    background-color: #0d1117;
+    background: #0d1117;
     color: white;
     display: flex;
-    flex-direction: column;
-    justify-content: space-around;
-}
+    flex-direction: column;} 
 
 p{
     margin: 0;
@@ -19,9 +15,15 @@ a:link, a:visited, a:hover, a:active{
     text-decoration: none;
 }
 
+.body{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+
 .header{
     display: flex;
-    justify-content: space-around;
+    justify-content: space-between;
     align-items: center;
 }
 
@@ -40,7 +42,7 @@ a:link, a:visited, a:hover, a:active{
 
 .hero-banner{
     display: flex;
-    justify-content: space-around;
+    justify-content: space-between;
     margin: 12px;
     padding: 12px;
 }
@@ -68,9 +70,10 @@ a:link, a:visited, a:hover, a:active{
     border-radius: 12px;
 }
 
-.body{
+.selections{
     display: flex;
     flex-direction: column;
+    background-color: white;
 }
 
 .section-title{
@@ -80,27 +83,25 @@ a:link, a:visited, a:hover, a:active{
 
 .container{
     display: flex;
+    width: 100px;
+    flex-wrap: nowrap;
+    gap: 16px;
 }
 
 .info{
     display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
+    flex-direction: column; 
 }
 
 .info img{
-    width: 300px;
-}
-.selections{
-    display: flex;
-    flex-direction: column;
-    background-color: white;
+    width: 150px;
 }
 
 .banner{
     display: flex;
     background-color: #e5e7eb;
     flex-direction: column;
+    justify-content: center;
 }
 
 .email-sign-up{
@@ -111,6 +112,8 @@ a:link, a:visited, a:hover, a:active{
 .footer{
     display: flex;
     flex-direction: column;
+    align-items: center;
     background: #0d1117;
+    margin: 12px;
 
 }
