@@ -8,22 +8,6 @@ body{
     color: white;
 } 
 
-
-.responsive-flex {
-  display: flex;
-  flex-direction: row;
-  gap: 1rem;
-}
-
-@media (max-width: 768px) {
-  .responsive-flex {
-    flex-direction: row;
-  }
-}
-
-
-
-
 p{
     margin: 0;
     padding: 0;
@@ -113,7 +97,6 @@ a:link, a:visited, a:hover, a:active{
 .container{
     display: flex;
     justify-content: center;
-    flex-wrap: nowrap;
     gap: 24px;
     margin-top: 25px;
 }
